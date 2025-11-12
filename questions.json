@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Which word is the simple subject in the sentence?<br> The happy dog ran across the park.",
+    "options": ["dog", "ran", "happy"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Which word is the simple predicate in the sentence?<br> The little girl danced gracefully on stage.",
+    "options": ["girl", "danced", "little"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "What is the simple subject in this sentence?<br> My brother plays soccer every weekend.",
+    "options": ["brother", "plays", "weekend"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "What is the simple predicate in this sentence? <br>The cat sleeps on the couch.",
+    "options": ["cat", "couch", "sleeps"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Which word is the simple subject in the sentence? <br>The red car stopped at the traffic light.",
+    "options": ["car", "red", "stopped"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "What is the simple predicate in this sentence?<br> My teacher reads a story every morning.",
+    "options": ["teacher", "reads", "morning"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Find the simple subject: <br>The fast train arrived on time.",
+    "options": ["fast", "train", "arrived"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Find the simple predicate:<br> The birds chirp in the morning.",
+    "options": ["birds", "chirp", "in"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Find the simple predicate:<br> The baby giggled happily.",
+    "options": ["baby", "happily", "giggled"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Which word is the simple subject?<br> The tall giraffe ate leaves from the tree.",
+    "options": ["giraffe", "tall", "ate"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Select the correct simple subject to complete the sentence.<br> My _________ bakes delicious cookies every weekend.",
+    "options": ["grandmother", "old dog", "graceful"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Select the correct simple predicate to complete the sentence. The playful dog _______ across the yard.",
+    "options": ["Runs", "Runs fast", "Very playful"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Select the correct simple subject to complete the sentence.<br> The talented _________ wrote a beautiful poem.",
+    "options": ["amazing girl", "beautiful girl", "girl"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Select the correct simple predicate to complete the sentence.<br> The baby _______ loudly in the crib.",
+    "options": ["cried and sneezed", "cried", "cried very"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Select the correct simple subject to complete the sentence.<br> The _________ shines brightly at night.",
+    "options": ["moon", "shiny moon", "right moon"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Select the simple subject in the sentence. <br>The brown horse ran across the field.",
+    "options": ["Brown horse", "Horse", "Across the field"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Select the simple predicate in the sentence. <br>The children played happily in the park.",
+    "options": ["Children", "Played", "Happily"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Select the simple subject in the sentence. <br>The little puppy barked loudly at the stranger.",
+    "options": ["Puppy", "Barked loudly", "Stranger"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Select the simple predicate in the sentence. <br>The loud thunder frightened the children.",
+    "options": ["Thunder", "Loud", "Frightened"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Select the simple subject in the sentence.<br> The small fish swam quickly in the pond.",
+    "options": ["Small fish", "Fish", "The fish"],
+    "correct": 1
+  }
+]
